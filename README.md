@@ -8,12 +8,12 @@ This repository contains lab assignments and practical implementations for Machi
 
 | Lab | Topic | Description & Algorithms | Dataset |
 |:---:|:---|:---|:---|
-| **Lab-1** | Data Preprocessing & EDA | Exploratory Data Analysis, missing value handling, feature scaling with `StandardScaler` | Titanic Dataset |
-| **Lab-2** | Linear Regression | Implementation and evaluation of Linear Regression with visualizations | Diabetes Dataset |
-| **Lab-3** | Classification & Logistic Regression | Binary classification, model evaluation metrics, and feature scaling | Breast Cancer Dataset |
-| **Lab-4** | Decision Tree Classifier | Decision tree modeling, tree visualization, and performance assessment | Iris Dataset |
-| **Lab-5** | Random Forest vs Decision Tree | Ensemble classification with `RandomForestClassifier` compared against `DecisionTreeClassifier` | Breast Cancer Dataset |
-| **Lab-6** | Hyperparameter Tuning & Grid Search | Optimizing model performance with `GridSearchCV` | Breast Cancer Dataset |
+| **Lab-1** | Data Preprocessing | Dataset cleaning, categorical encoding, feature scaling with `StandardScaler`, and train/test split | Titanic Dataset |
+| **Lab-2** | Simple & Multiple Linear Regression | Simple vs. Multivariate Linear Regression, residual & correlation analysis, and metric comparison | Diabetes Dataset |
+| **Lab-3** | Logistic Regression | Exploratory Data Analysis, feature scaling, binary classification, and evaluation metrics | Breast Cancer Dataset |
+| **Lab-4** | Decision Tree Classifier | EDA, Decision Tree modeling (`gini`/`entropy`), evaluation, and overfitting/underfitting experiments | Iris Dataset |
+| **Lab-5** | Random Forest Classifier | `RandomForestClassifier` training, evaluation, confusion matrix, and comparison with Decision Tree | Breast Cancer Dataset |
+| **Lab-6** | Support Vector Machine (SVM) Classifier | `SVC` binary classification with `GridSearchCV` kernel/parameter tuning and confusion matrix | Breast Cancer Dataset |
 | **Lab-8** | K-Nearest Neighbors (KNN) | Instance-based learning, distance metrics, and K tuning | Iris Dataset |
 | **Lab-9** | Naive Bayes Classifier | Probabilistic classification using Gaussian Naive Bayes (`GaussianNB`) | Iris Dataset |
 | **Lab-10** | Unsupervised Learning & Clustering | K-Means clustering, Elbow method, and Silhouette score evaluation | Mall Customers Dataset |
