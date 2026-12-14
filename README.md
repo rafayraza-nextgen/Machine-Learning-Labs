@@ -12,7 +12,7 @@ This repository contains lab assignments and practical implementations for Machi
 | **Lab-2** | Linear Regression | Implementation and evaluation of Linear Regression with visualizations | Diabetes Dataset |
 | **Lab-3** | Classification & Logistic Regression | Binary classification, model evaluation metrics, and feature scaling | Breast Cancer Dataset |
 | **Lab-4** | Decision Tree Classifier | Decision tree modeling, tree visualization, and performance assessment | Iris Dataset |
-| **Lab-5** | Support Vector Machines (SVM) | SVM classification with linear and non-linear kernels | Breast Cancer Dataset |
+| **Lab-5** | Random Forest vs Decision Tree | Ensemble classification with `RandomForestClassifier` compared against `DecisionTreeClassifier` | Breast Cancer Dataset |
 | **Lab-6** | Hyperparameter Tuning & Grid Search | Optimizing model performance with `GridSearchCV` | Breast Cancer Dataset |
 | **Lab-8** | K-Nearest Neighbors (KNN) | Instance-based learning, distance metrics, and K tuning | Iris Dataset |
 | **Lab-9** | Naive Bayes Classifier | Probabilistic classification using Gaussian Naive Bayes (`GaussianNB`) | Iris Dataset |
