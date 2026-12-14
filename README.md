@@ -17,6 +17,9 @@ This repository contains lab assignments and practical implementations for Machi
 | **Lab-8** | K-Nearest Neighbors (KNN) | Instance-based learning, distance metrics, and K tuning | Iris Dataset |
 | **Lab-9** | Naive Bayes Classifier | Probabilistic classification using Gaussian Naive Bayes (`GaussianNB`) | Iris Dataset |
 | **Lab-10** | Unsupervised Learning & Clustering | K-Means clustering, Elbow method, and Silhouette score evaluation | Mall Customers Dataset |
+| **Lab-11** | Hierarchical Agglomerative Clustering | Dendrogram visualization, Ward & linkage comparison, `AgglomerativeClustering`, Adjusted Rand Index | Iris Dataset |
+| **Lab-12** | ML x AR: Object Classification Overlay | Real-time/image object classification with pretrained `MobileNetV2` and confidence-colored AR overlay | Camera Image / ImageNet |
+| **Lab-13** | ML x AR: Gesture Recognition | Hand keypoint preprocessing, `RandomForestClassifier` gesture recognition, and AR interaction demo | Synthetic 21-Keypoint Hand Data |
 
 ---
 
